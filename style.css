@@ -75,6 +75,10 @@ h1 {
   margin-bottom: 5vmin;
 }
 
+.hide {
+  display: none;
+}
+
 @media (max-width: 450px) {
   .msg-container {
     display: flex;
